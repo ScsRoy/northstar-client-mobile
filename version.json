@@ -1,0 +1,23 @@
+{
+  "latest_version_code": 26,
+  "latest_version_name": "1.0.0",
+  "apk_url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.0/NorthstarRP-v1.0.0.apk",
+  "apk_sha256": "84e525926a2f0566bfe2dc28f3d88d8cdcc4b9cc4083dbd359344d8bb4d2c2ba",
+  "apk_size": 46955062,
+  "force_update": false,
+  "changelog": "- Migrasi penuh protokol 0.3.DL-R1 Native & perbaikan skin standar GTA:SA (ID 2 maccer)\n- Fix crash CColModel::CColModel() (perluasan ColModelPool 10150 -> 32000 slot)\n- Perbaikan objek SA:MP PC (ID 19482 / CEF Videotron) & collision spawn\n- Konfigurasi OTA Auto-Updater ke repositori resmi ScsRoy/northstar-client-mobile",
+  "assets": [
+    {
+      "path": "SAMP/SAMP.ide",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.0/SAMP.ide",
+      "size": 89349,
+      "sha256": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a"
+    },
+    {
+      "path": "SAMP/SAMPCOL.img",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.0/SAMPCOL.img",
+      "size": 3305472,
+      "sha256": "aa6dabfb4b38e3b79949bbb3aa4f90c7e4fd3909feed37335b2d656e73089490"
+    }
+  ]
+}
