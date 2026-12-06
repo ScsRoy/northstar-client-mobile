@@ -1,21 +1,21 @@
 {
-  "latest_version_code": 28,
-  "latest_version_name": "1.0.2",
-  "apk_url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.2/NorthstarRP-v1.0.2.apk",
-  "apk_sha256": "784e175b16080907040926a8d467cba6fc3e69ac77f1a887d16672ac4d17a842",
-  "apk_size": 46977182,
+  "latest_version_code": 29,
+  "latest_version_name": "1.0.3",
+  "apk_url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.3/NorthstarRP-v1.0.3.apk",
+  "apk_sha256": "7b65b520fc51f4d2c0bb5590cd88398ddba27ee08a405571d3560db7c29a16c0",
+  "apk_size": 46981808,
   "force_update": false,
-  "changelog": "- Object Editor gaya SA:MP PC (3D Gizmo): sumbu 3D X (Merah), Y (Hijau), Z (Biru) langsung di objek untuk Move (panah), Rotate (cincin), dan Scale (kotak) dengan interaksi sentuh & drag langsung\n- Toolbar ikon ringkas di bagian bawah (Move, Rotate, Scale, Save disket, Cancel) menggantikan tombol teks vertikal mobile lama\n- Perbaikan sinkronisasi bPlayerObj & pembatalan EditObject/EditDynamicObject/EditAttachedObject agar 100% kompatibel dengan server\n- Seluruh perbaikan sebelumnya tetap aktif (CEF Videotron, tombol kontrol Android, Skin ID 2, ColModelPool 32000, 0.3.DL-R1 Native)",
+  "changelog": "- Porting & perbaikan penuh CustomVehClient (Packet 225 / 0xE1) di native libSAMP.so: handshake CLIENT_HELLO dipindahkan ke RPC_InitGame dengan retry otomatis agar seluruh kendaraan kustom CustomVehServer termuat normal\n- Perluasan aman CVehicleStructure::m_pInfoPool (50 -> 250 slot) serta guard headroom pool & auto-fallback ke baseModelId untuk mencegah crash saat memuat mod kendaraan\n- Dukungan unduhan asinkron HTTP & HTTPS (termasuk redirect & timeout 30 detik untuk file DFF/TXD besar) dengan verifikasi CRC32 lokal\n- Seluruh perbaikan sebelumnya tetap aktif (3D Gizmo Object Editor, CEF Videotron, tombol kontrol Android, Skin ID 2, ColModelPool 32000, 0.3.DL-R1 Native)",
   "assets": [
     {
       "path": "SAMP/SAMP.ide",
-      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.2/SAMP.ide",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.3/SAMP.ide",
       "size": 89349,
       "sha256": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a"
     },
     {
       "path": "SAMP/SAMPCOL.img",
-      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.2/SAMPCOL.img",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.3/SAMPCOL.img",
       "size": 3305472,
       "sha256": "aa6dabfb4b38e3b79949bbb3aa4f90c7e4fd3909feed37335b2d656e73089490"
     }
