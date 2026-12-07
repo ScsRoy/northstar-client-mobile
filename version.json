@@ -1,21 +1,21 @@
 {
-  "latest_version_code": 33,
-  "latest_version_name": "1.0.7",
-  "apk_url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.7/NorthstarRP-v1.0.7.apk",
-  "apk_sha256": "d389f0a7ba169ab44d27bf9f82dc428ef4af097737f2f19df3a9640bba50f0fa",
-  "apk_size": 47030381,
+  "latest_version_code": 34,
+  "latest_version_name": "1.0.8",
+  "apk_url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.8/NorthstarRP-v1.0.8.apk",
+  "apk_sha256": "483b0a1b146b2297165fdbcc449f4e4e007115618f879f7b9e5e866300e676ed",
+  "apk_size": 47030525,
   "force_update": false,
-  "changelog": "- Tombol CTRL baru di sebelah GFX untuk membuka menu ganda: Tombol Native GTA SA (Change Button Position / CAdjustableHUD) dan Editor Tombol Client\n- Custom Layout Editor untuk 7 tombol Android Client (Mikrofon/Voice, Tombol Ekstra >>/Aksi, Kunci Kendaraan, Penumpang G, Tombol Chat, GFX, CTRL): drag-and-drop bebas dengan clamping layar, skala 0.6x-1.6x, opasitas 35%-100%, Reset Default, Batal, dan Simpan permanen ke SharedPreferences + settings.ini\n- Stabilisasi input & CEF saat keluar dari menu Change Button Position bawaan GTA SA (auto SaveToDisk + kembali mulus ke gameplay)",
+  "changelog": "- Hapus tombol toggle Chat dari HUD & ClientButtonEditor; tampilan Chat kini otomatis selalu aktif (ketuk kotak chat pojok kiri atas untuk mengetik)\n- Pengaturan permanen client: Angle Kamera Kendaraan dikunci Low, Vibration/Haptics dikunci OFF (native + Java), dan Free Aim murni dikunci permanen tanpa Aim Lock/Auto-Aim\n- Custom Layout Editor tombol client (6 tombol: Mikrofon/Voice, >>, Lock, G, GFX, CTRL) tersimpan permanen + tombol CTRL di samping GFX untuk buka langsung Change Button Position native GTA SA",
   "assets": [
     {
       "path": "SAMP/SAMP.ide",
-      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.7/SAMP.ide",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.8/SAMP.ide",
       "size": 89349,
       "sha256": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a"
     },
     {
       "path": "SAMP/SAMPCOL.img",
-      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.7/SAMPCOL.img",
+      "url": "https://github.com/ScsRoy/northstar-client-mobile/releases/download/v1.0.8/SAMPCOL.img",
       "size": 3305472,
       "sha256": "aa6dabfb4b38e3b79949bbb3aa4f90c7e4fd3909feed37335b2d656e73089490"
     }
